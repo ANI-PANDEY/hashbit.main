@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Course Assignment</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        body { display: flex; flex-direction: column; min-height: 100vh; background-color: #f9f9f9; }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo { font-size: 26px; font-weight: bold; letter-spacing: 1px; }
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 10px;
+            font-size: 14px;
+            padding: 8px 12px;
+            background-color: #34495e;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+        .social-links a:hover { background-color: #e74c3c; }
+
+        nav { background-color: #e74c3c; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        nav ul { list-style: none; display: flex; justify-content: center; }
+        nav ul li a {
+            display: block; padding: 15px 25px; color: white;
+            text-decoration: none; font-weight: 600; text-transform: uppercase;
+        }
+        nav ul li a:hover { background-color: #c0392b; }
+        .container { display: flex; flex: 1; max-width: 1200px; margin: 0 auto; width: 100%; }
+        aside {
+            background-color: #ffffff;
+            width: 25%;
+            padding: 25px;
+            border-right: 1px solid #eee;
+        }
+        aside h3 { margin-bottom: 15px; color: #2c3e50; border-bottom: 2px solid #e74c3c; padding-bottom: 5px; display: inline-block;}
+        aside ul { list-style-type: none; }
+        aside ul li { margin-bottom: 10px; }
+        aside ul li a { text-decoration: none; color: #555; }
+        aside ul li a:hover { color: #e74c3c; padding-left: 5px; transition: 0.2s; }
+        main { width: 75%; padding: 25px; background-color: white; }
+        main h1 { color: #2c3e50; margin-bottom: 10px; }
+        main p.intro { color: #666; margin-bottom: 30px; line-height: 1.6; }
+        .box-container { display: flex; justify-content: space-between; gap: 20px; }       
+        .box {
+            border: 1px solid #eee;
+            border-radius: 8px;
+            padding: 15px;
+            width: 32%;
+            background: #fff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .box img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+        .box h3 { color: #2c3e50; margin-bottom: 10px; font-size: 18px; }
+        .box p { font-size: 14px; color: #666; line-height: 1.5; margin-bottom: 15px; }
+        .box-btn {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #2c3e50;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+        .box-btn:hover { background-color: #e74c3c; }
+        footer { background-color: #2c3e50; color: #bdc3c7; text-align: center; padding: 20px; margin-top: auto; }
+        @media (max-width: 768px) {
+            .container, .box-container { flex-direction: column; }
+            aside, main, .box { width: 100%; }
+            .box { margin-bottom: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">CodeMaster</div>
+        <div class="social-links">
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+            <a href="https://www.twitter.com" target="_blank">Twitter</a>
+            <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#mentors">Mentors</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <aside>
+            <h3>Latest Updates</h3>
+            <p style="font-size: 14px; color: #666; margin-bottom: 15px;">Check out our recent news and class schedules.</p>
+            <ul>
+                <li><a href="#"> New Python Batch</a></li>
+                <li><a href="#"> Web Design Workshop</a></li>
+                <li><a href="#"> Student Success Stories</a></li>
+                <li><a href="#">Download Syllabus</a></li>
+            </ul>
+            
+            <br>
+            <h3>Support</h3>
+            <ul>
+                <li><a href="#"> Help Center</a></li>
+                <li><a href="#"> FAQ</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <h1>Welcome to CodeMaster</h1>
+            <p class="intro">
+                We provide top-notch education in computer programming. Below are our three most popular courses tailored for beginners and advanced students alike.
+            </p>
+
+            <div class="box-container">
+                
+                <div class="box">
+                    <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=400&q=80" alt="HTML5 Course">
+                    <h3>HTML5 & CSS3</h3>
+                    <p>Learn the building blocks of the web. Master structure and design to create beautiful static websites.</p>
+                    <a href="https://www.w3schools.com/html/" target="_blank" class="box-btn">View Course</a>
+                </div>
+
+                <div class="box">
+                    <img src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=400&q=80" alt="JavaScript Course">
+                    <h3>JavaScript Logic</h3>
+                    <p>Add interactivity to your sites. Learn DOM manipulation, events, and modern ES6+ syntax.</p>
+                    <a href="https://www.w3schools.com/js/" target="_blank" class="box-btn">View Course</a>
+                </div>
+
+                <div class="box">
+                    <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&q=80" alt="React Course">
+                    <h3>React Framework</h3>
+                    <p>Build powerful single-page applications using the world's most popular frontend library.</p>
+                    <a href="https://react.dev/" target="_blank" class="box-btn">View Course</a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 CodeMaster Institute. <br> Designed for the students.</p>
+    </footer>
+
+</body>
+</html>

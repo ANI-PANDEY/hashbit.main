@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "../../../HASHBIT"
+		},
+		{
+			"path": "../../../bok my show"
+		},
+		{
+			"path": "../../../calc"
+		},
+		{
+			"path": "../../../TODO"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501,
+		"liveServer.settings.multiRootWorkspaceName": "HASHBIT"
+	}
+}
